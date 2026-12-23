@@ -1,50 +1,19 @@
-<h2 align="left">Halo Halo</h2>
-
-![irfanramdhan123](img/github-header-banner.png)
-
-<p align="left">Saya Irfan, seorang mahasiswa Teknik Informatika, Institut Teknologi Sumatera<br>lagi belajar..</p>
-
-###
-
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="60" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="60" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="60" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
-</div>
 
-###
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:7f1d1d,100:1e1b4b&text=Irfan&fontColor=ffffff&fontSize=64&fontAlignY=36&desc=Belajar%20belajar&descSize=20&descAlignY=58" width="100%" alt="Irfan, belajar belajar">
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=EF4444&center=true&vCenter=true&width=600&height=40&lines=Mahasiswa+Teknik+Informatika+ITERA;Lagi+belajar+web+dan+mobile" alt="Mahasiswa Teknik Informatika ITERA, lagi belajar web dan mobile">
 
-###
+<img src="https://skillicons.dev/icons?i=py,cpp,java,js,html,css,react,kotlin,figma" alt="Python, C++, Java, JavaScript, HTML, CSS, React, Kotlin, Figma">
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=irfanramadhan123&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-</div>
+[![Portofolio](https://img.shields.io/badge/Portofolio-7f1d1d?style=for-the-badge&logo=vercel&logoColor=white)](https://web-porto-kohl-seven.vercel.app)
+[![Instagram](https://img.shields.io/badge/Instagram-1e1b4b?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/irfanrmdan)
 
-###
+<img src="https://streak-stats.demolab.com?user=irfanramadhan123&theme=transparent&hide_border=true&ring=EF4444&fire=EF4444&currStreakLabel=EF4444&sideLabels=EF4444&currStreakNum=EF4444&sideNums=EF4444&dates=7D8590" alt="Streak kontribusi GitHub">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/irfanramadhan123/irfanramadhan123/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/irfanramadhan123/irfanramadhan123/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/irfanramadhan123/irfanramadhan123/output/pacman-contribution-graph.svg">
+  <img alt="Grafik kontribusi bergaya Pac-Man" src="https://raw.githubusercontent.com/irfanramadhan123/irfanramadhan123/output/pacman-contribution-graph.svg">
 </picture>
 
-###
+</div>
